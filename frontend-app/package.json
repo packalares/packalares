@@ -50,8 +50,10 @@
     "follow-redirects": "1.16.2",
     "launch-editor": "2.14.2",
     "fast-uri": "3.1.9",
-    "minimatch": "11.0.7",
+    "minimatch": "11.0.10",
     "terser": "5.51.3",
-    "http-proxy-middleware": "2.0.12"
+    "http-proxy-middleware": "2.0.12",
+    "cross-spawn": "7.1.1",
+    "websocket-driver": "0.8.0"
   }
 }
